@@ -1,0 +1,13 @@
+
+# Large datasets exceeding GitHub's file limit
+Level 1/Task_4_Sentiment_Analysis/data/Reviews.csv
+Level 1/Task_4_Sentiment_Analysis/data/analyzed_reviews.csv
+Level 2/Task_7_Fraud_Detection/data/creditcard.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
